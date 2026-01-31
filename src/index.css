@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Birthstone&family=Passion+One:wght@400;700;900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sen:wght@400..800&family=Sriracha&display=swap');
+@import "tailwindcss";
+
+* {
+    font-family: "Sen", sans-serif;
+}
